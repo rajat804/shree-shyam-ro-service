@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>AquaShield RO | Premium Water Purifiers & Instant Support</title>
+    <!-- Bootstrap 5 CSS + JS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome 6 (latest) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: refined modern -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./plan.css">
+</head>
+<body>
+    <div class="marquee-box">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            <span class="marquee-text">
+                💧 <strong>Shuddh Paani, Swasth Zindagi</strong> | 🌟 High Quality RO Water Purifier for Home & Office |
+                🔧 RO Sales • Installation • Service • Repair |
+                <span class="blink">🎉 15% OFF + Free Installation + 1 Year AMC 🎉</span> |
+                <a href="tel:+917217747900"><i class="fas fa-phone-alt"></i> +91 72177 47900 Call Now</a>
+            </span>
+        </marquee>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top nav-premium">
+        <div class="container">
+            <a class="brand-logo" href="#"><i class="fas fa-water"></i> RO<span style="color:#00B4A0;">Shield</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./aboutus.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./allproduct.html">All Products</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">RO Installation</a></li>
+                            <li><a class="dropdown-item" href="#">RO Repair</a></li>
+                            <li><a class="dropdown-item" href="#">Filter Change</a></li>
+                            <li><a class="dropdown-item" href="#">AMC Service</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./plan.html">Plans</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Page Header -->
+<section class="plans-page-header">
+    <div class="container text-center">
+        <nav class="mb-3">
+            <a href="#" class="text-white-50 text-decoration-none">Home</a> 
+            <i class="fas fa-chevron-right mx-2 text-white-50" style="font-size: 10px;"></i>
+            <span class="text-white">Plans & Packages</span>
+        </nav>
+        <h1 class="plans-page-title">Choose Your Perfect Plan</h1>
+        <p class="text-white-50 mt-3">Flexible AMC & Service plans for your RO water purifier</p>
+    </div>
+</section>
+
+<!-- Plans Section -->
+<div class="container my-5">
+    <!-- Billing Toggle -->
+    <div class="text-center mb-5" data-aos="fade-up">
+        <div class="plans-toggle">
+            <button class="plans-toggle-btn active" onclick="togglePlan('monthly')">Monthly</button>
+            <button class="plans-toggle-btn" onclick="togglePlan('yearly')">Yearly <span class="plans-save-badge">Save 20%</span></button>
+        </div>
+    </div>
+
+    <div class="plans-container" id="plansContainer">
+        <!-- Basic Plan -->
+        <div class="plan-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="plan-header">
+                <div class="plan-icon">
+                    <i class="fas fa-droplet"></i>
+                </div>
+                <h2 class="plan-name">Basic Care</h2>
+                <div>
+                    <span class="plan-price monthly-price">₹299</span>
+                    <span class="plan-price yearly-price" style="display: none;">₹2,870</span>
+                    <small>/month</small>
+                    <span class="plan-original-price yearly-original" style="display: none;">₹3,588</span>
+                </div>
+                <div class="plan-save yearly-save" style="display: none;">Save ₹718 yearly</div>
+            </div>
+            <div class="plan-features">
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Annual Service (1 time)</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Filter Cleaning & Inspection</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>10% Discount on Spare Parts</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-times-circle"></i>
+                    <span class="feature-na">Free Filter Replacement</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-times-circle"></i>
+                    <span class="feature-na">Priority Support</span>
+                </div>
+            </div>
+            <div class="plan-footer">
+                <a href="tel:+917217747900" class="btn-plan">
+                    <i class="fas fa-phone-alt"></i> Enroll Now
+                </a>
+            </div>
+        </div>
+
+        <!-- Popular Plan - Standard -->
+        <div class="plan-card popular" data-aos="fade-up" data-aos-delay="200">
+            <span class="popular-badge"><i class="fas fa-star me-1"></i> Most Popular</span>
+            <div class="plan-header">
+                <div class="plan-icon" style="background: linear-gradient(135deg, var(--plans-orange), #FF4757);">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h2 class="plan-name">Standard Plus</h2>
+                <div>
+                    <span class="plan-price monthly-price">₹499</span>
+                    <span class="plan-price yearly-price" style="display: none;">₹4,790</span>
+                    <small>/month</small>
+                    <span class="plan-original-price yearly-original" style="display: none;">₹5,988</span>
+                </div>
+                <div class="plan-save yearly-save" style="display: none;">Save ₹1,198 yearly</div>
+            </div>
+            <div class="plan-features">
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Annual Service (2 times)</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Filter Replacement (1 time)</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>20% Discount on Spare Parts</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Priority Customer Support</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Water Quality Testing</span>
+                </div>
+            </div>
+            <div class="plan-footer">
+                <a href="tel:+917217747900" class="btn-plan">
+                    <i class="fas fa-phone-alt"></i> Enroll Now
+                </a>
+            </div>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="plan-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="plan-header">
+                <div class="plan-icon" style="background: linear-gradient(135deg, var(--plans-purple), #A855F7);">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h2 class="plan-name">Premium Care</h2>
+                <div>
+                    <span class="plan-price monthly-price">₹799</span>
+                    <span class="plan-price yearly-price" style="display: none;">₹7,670</span>
+                    <small>/month</small>
+                    <span class="plan-original-price yearly-original" style="display: none;">₹9,588</span>
+                </div>
+                <div class="plan-save yearly-save" style="display: none;">Save ₹1,918 yearly</div>
+            </div>
+            <div class="plan-features">
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Quarterly Service (4 times)</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Filter Replacement (2 times)</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>30% Discount on Spare Parts</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>24/7 Emergency Support</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free Installation & Demo</span>
+                </div>
+                <div class="plan-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Extended Warranty + 1 Year</span>
+                </div>
+            </div>
+            <div class="plan-footer">
+                <a href="tel:+917217747900" class="btn-plan">
+                    <i class="fas fa-phone-alt"></i> Enroll Now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- One Time Service Plans -->
+    <h2 class="text-center mt-5 mb-4" data-aos="fade-up">One-Time Service Plans</h2>
+    <div class="row g-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-md-4">
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-icon" style="background: linear-gradient(135deg, #10B981, #059669);">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h2 class="plan-name">Basic Service</h2>
+                    <div class="plan-price">₹499</div>
+                    <div class="plan-save">One Time</div>
+                </div>
+                <div class="plan-features">
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Complete RO Cleaning</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Filter Inspection</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Water Quality Check</span></div>
+                </div>
+                <div class="plan-footer">
+                    <a href="tel:+917217747900" class="btn-plan btn-plan-outline">Book Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-icon" style="background: linear-gradient(135deg, var(--plans-orange), #FF4757);">
+                        <i class="fas fa-filter"></i>
+                    </div>
+                    <h2 class="plan-name">Filter Change</h2>
+                    <div class="plan-price">₹899</div>
+                    <div class="plan-save">Including Filter</div>
+                </div>
+                <div class="plan-features">
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Complete Filter Replacement</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>RO Membrane Check</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Free Delivery</span></div>
+                </div>
+                <div class="plan-footer">
+                    <a href="tel:+917217747900" class="btn-plan btn-plan-outline">Book Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="plan-card">
+                <div class="plan-header">
+                    <div class="plan-icon" style="background: linear-gradient(135deg, var(--plans-purple), #A855F7);">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h2 class="plan-name">Complete Repair</h2>
+                    <div class="plan-price">₹1,499</div>
+                    <div class="plan-save">Diagnostic Included</div>
+                </div>
+                <div class="plan-features">
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Full System Diagnosis</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>Parts Replacement</span></div>
+                    <div class="plan-feature"><i class="fas fa-check-circle"></i><span>3 Months Warranty</span></div>
+                </div>
+                <div class="plan-footer">
+                    <a href="tel:+917217747900" class="btn-plan btn-plan-outline">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <div class="plans-comparison" data-aos="fade-up">
+        <h3 class="text-center mb-4">Plan Comparison</h3>
+        <table class="comparison-table">
+            <thead>
+                <tr><th>Features</th><th>Basic Care</th><th>Standard Plus</th><th>Premium Care</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Annual Service</td><td>1 Time</td><td>2 Times</td><td>4 Times</td></tr>
+                <tr><td>Free Filter Replacement</td><td><i class="fas fa-times times"></i></td><td>1 Time</td><td>2 Times</td></tr>
+                <tr><td>Spare Parts Discount</td><td>10%</td><td>20%</td><td>30%</td></tr>
+                <tr><td>Priority Support</td><td><i class="fas fa-times times"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                <tr><td>24/7 Emergency Support</td><td><i class="fas fa-times times"></i></td><td><i class="fas fa-times times"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                <tr><td>Water Testing</td><td><i class="fas fa-times times"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                <tr><td>Extended Warranty</td><td><i class="fas fa-times times"></i></td><td><i class="fas fa-times times"></i></td><td>+1 Year</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Custom Service Card -->
+    <div class="custom-service-card" data-aos="fade-up">
+        <i class="fas fa-building" style="font-size: 3rem; margin-bottom: 20px;"></i>
+        <h3>Corporate & Bulk Plans</h3>
+        <p>Special discounts for offices, apartments, and bulk orders. Custom plans available.</p>
+        <a href="tel:+917217747900" class="btn-custom">
+            <i class="fas fa-phone-alt"></i> Call for Quote
+        </a>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="plans-faq" data-aos="fade-up">
+        <h3 class="text-center mb-4">Frequently Asked Questions</h3>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>What is included in the Annual Maintenance Contract (AMC)?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Our AMC plans include regular servicing, filter cleaning, water quality testing, and discounts on spare parts. Premium plans also include free filter replacement and priority support.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>How do I schedule a service appointment?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                You can call us at +91 72177 47900 or book through our website. Our customer support team will schedule a convenient time for your service appointment.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Is there any installation charge for new RO purifiers?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                No, installation is completely free for all new RO purifiers purchased from AquaShield. Our trained technicians will install and demo the product at your location.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Can I cancel my AMC plan anytime?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Yes, you can cancel your AMC plan with a 30-day notice. Refund will be processed for the remaining period as per our cancellation policy.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Do you provide service for all RO brands?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                Yes, we provide service and repair for all major RO brands including Kent, Eureka Forbes, Aquaguard, Pureit, Livpure, and more.
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 600, once: true });
+
+    // Toggle Monthly/Yearly Pricing
+    function togglePlan(type) {
+        const monthlyPrices = document.querySelectorAll('.monthly-price');
+        const yearlyPrices = document.querySelectorAll('.yearly-price');
+        const yearlyOriginals = document.querySelectorAll('.yearly-original');
+        const yearlySaves = document.querySelectorAll('.yearly-save');
+        const btns = document.querySelectorAll('.plans-toggle-btn');
+        
+        btns.forEach(btn => btn.classList.remove('active'));
+        
+        if (type === 'monthly') {
+            btns[0].classList.add('active');
+            monthlyPrices.forEach(p => p.style.display = 'inline');
+            yearlyPrices.forEach(p => p.style.display = 'none');
+            yearlyOriginals.forEach(p => p.style.display = 'none');
+            yearlySaves.forEach(p => p.style.display = 'none');
+        } else {
+            btns[1].classList.add('active');
+            monthlyPrices.forEach(p => p.style.display = 'none');
+            yearlyPrices.forEach(p => p.style.display = 'inline');
+            yearlyOriginals.forEach(p => p.style.display = 'inline');
+            yearlySaves.forEach(p => p.style.display = 'inline-block');
+        }
+    }
+
+    // FAQ Toggle
+    function toggleFaq(element) {
+        const answer = element.nextElementSibling;
+        const icon = element.querySelector('i');
+        
+        element.classList.toggle('active');
+        answer.classList.toggle('show');
+        
+        if (answer.classList.contains('show')) {
+            icon.style.transform = 'rotate(180deg)';
+        } else {
+            icon.style.transform = 'rotate(0deg)';
+        }
+    }
+</script>
+
+</body>
+</html>

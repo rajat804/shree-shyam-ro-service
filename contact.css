@@ -1,0 +1,457 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --contact-primary: #0066FF;
+            --contact-deep: #0044AA;
+            --contact-teal: #00B8A9;
+            --contact-orange: #FF6B35;
+            --contact-purple: #7C3AED;
+            --contact-pink: #EC4899;
+            --contact-dark: #1A2A3A;
+            --contact-gray: #F8FAFE;
+            --contact-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --contact-shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.12);
+            --contact-shadow-xl: 0 30px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #F0F4F9;
+            color: var(--contact-dark);
+            overflow-x: hidden;
+        }
+
+        /* Page Header */
+        .contact-header {
+            background: linear-gradient(135deg, var(--contact-deep) 0%, var(--contact-primary) 50%, var(--contact-teal) 100%);
+            padding: 80px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 70%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            transform: rotate(35deg);
+            pointer-events: none;
+        }
+
+        .contact-header::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 50%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(0,180,169,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .contact-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 15px;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .contact-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.9);
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Contact Cards */
+        .contact-card {
+            background: white;
+            border-radius: 24px;
+            padding: 35px 25px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            box-shadow: var(--contact-shadow);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .contact-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            transition: height 0.4s ease;
+            z-index: -1;
+        }
+
+        .contact-card:hover::before {
+            height: 100%;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--contact-shadow-xl);
+            color: white;
+        }
+
+        .contact-card-icon {
+            width: 85px;
+            height: 85px;
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover .contact-card-icon {
+            transform: scale(1.1) rotate(360deg);
+            background: white;
+        }
+
+        .contact-card:hover .contact-card-icon i {
+            color: var(--contact-primary);
+        }
+
+        .contact-card-icon i {
+            font-size: 2.5rem;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .contact-card-detail {
+            color: inherit;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .contact-card-detail:hover {
+            letter-spacing: 0.5px;
+        }
+
+        /* Form Section */
+        .form-wrapper {
+            background: white;
+            border-radius: 30px;
+            padding: 45px;
+            box-shadow: var(--contact-shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(0,102,255,0.03) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .form-title {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, var(--contact-deep), var(--contact-primary));
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .form-control, .form-select {
+            border: 2px solid #E9EEF5;
+            border-radius: 14px;
+            padding: 14px 20px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--contact-primary);
+            box-shadow: 0 0 0 4px rgba(0, 102, 255, 0.1);
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            color: white;
+            border: none;
+            padding: 16px 35px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 102, 255, 0.4);
+        }
+
+        /* Map Card */
+        .map-card {
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: var(--contact-shadow-lg);
+            height: 100%;
+        }
+
+        .map-card iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+        }
+
+        .address-card {
+            padding: 25px;
+        }
+
+        /* Service Areas */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+        }
+
+        .service-city {
+            background: white;
+            padding: 18px 12px;
+            border-radius: 18px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: var(--contact-shadow);
+        }
+
+        .service-city:hover {
+            transform: translateY(-8px);
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            color: white;
+        }
+
+        .service-city i {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .service-city span {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* Emergency Banner */
+        .emergency-banner {
+            background: linear-gradient(135deg, #FF4757, var(--contact-orange));
+            border-radius: 30px;
+            padding: 45px;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .emergency-banner::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            left: -10%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .emergency-banner::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            right: -10%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .emergency-icon {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .emergency-btn {
+            background: white;
+            color: var(--contact-orange);
+            padding: 14px 40px;
+            border-radius: 60px;
+            font-weight: 800;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .emergency-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            gap: 18px;
+        }
+
+        /* Social Section */
+        .social-section {
+            background: white;
+            border-radius: 30px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-circle {
+            width: 55px;
+            height: 55px;
+            background: var(--contact-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--contact-primary);
+            font-size: 1.4rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-circle:hover {
+            background: linear-gradient(135deg, var(--contact-primary), var(--contact-teal));
+            color: white;
+            transform: translateY(-8px) rotate(360deg);
+        }
+
+        /* Rating Stars */
+        .rating-stars i {
+            font-size: 1.2rem;
+            margin: 0 2px;
+        }
+
+        /* Floating WhatsApp */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            animation: waPulse 2s infinite;
+        }
+
+        .floating-wa a {
+            color: white;
+            font-size: 2rem;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.5);
+        }
+
+        @keyframes waPulse {
+            0% { box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 10px 35px rgba(37, 211, 102, 0.7); }
+            100% { box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-title { font-size: 2rem; }
+            .form-wrapper { padding: 25px; }
+            .form-title { font-size: 1.5rem; }
+            .emergency-banner { padding: 30px; }
+            .floating-wa { width: 55px; height: 55px; bottom: 20px; right: 20px; }
+            .floating-wa a { font-size: 1.6rem; }
+        }
